@@ -1,13 +1,13 @@
 {
-  "statusGeral": "Fluido",
-  "ultimaAtualizacao": "2026-12-02T00:14:46.808115-03:00",
-  "tempoEstimadoMinutos": 75,
+  "statusGeral": "Lento",
+  "ultimaAtualizacao": "2026-12-02T23:48:58.419318-03:00",
+  "tempoEstimadoMinutos": 95,
   "tempoNormalMinutos": 75,
   "alertas": [
     {
       "ponto": "Pedágio de Simões Filho (Km 599)",
-      "status": "Fluido",
-      "mensagem": "Fluxo normal."
+      "status": "Lento",
+      "mensagem": "Lentidão acentuada devido a registro de acidente nas imediações."
     },
     {
       "ponto": "Trecho de Amélia Rodrigues (Km 545)",
@@ -22,22 +22,23 @@
   ],
   "noticias": [
     {
-      "titulo": "Notícia de Teste: Sem ocorrências graves registradas nas últimas horas",
-      "link": "",
-      "fonte": "Mídias Locais",
-      "data": "2026-12-02T00:14:46.808115-03:00",
-      "resumo": "O tráfego na BR-324 opera sob condições normais nos principais trechos. Não há registros de acidentes severos ou interdições de faixas na rodovia."
+      "titulo": "Duas pessoas ficam feridas após acidente com moto na BR-324",
+      "link": "https://www.google.com/url?opi=89978449&q=CAESogEBxCJF12yOOaDN00iE2MrPsX-Ky73d6VWx3U_I59OO-poNqe2FqFea-BqWolJgh6eFN_7g4jg-d7QgyISWQ6WAA-4fjx0mQpky54z1PHuD2YFdSujftVAC1q83k8txHAQ8sAcP45AjlTuKLNuuNkGJarjRwih5eibml3scNesRcxLfOafHCj_j8CviWlniIQ9h-gj_MYuKEhiBj4G_iVD1mvY&sa=U&uoh=3&ved=2ahUKEwiS_Y7qnLaYAxXwFVkFHY5BHgIQxfQBegQIDRAC&usg=AOvVaw1gjQhGqWD9GNZEU9D9sH-H",
+      "fonte": "Portal Salvador FM",
+      "data": "2026-12-02T07:49:02.547838-03:00",
+      "resumo": "Duas pessoas ficaram feridas após um acidente envolvendo uma moto na BR-324. O caso aconteceu na noite de terça-feira (2), perto do muni.",
+      "hoje": true
     }
   ],
   "metricas": {
     "totalRegistros": 6,
-    "percentualFluido": 66.7,
+    "percentualFluido": 50.0,
     "percentualAtencao": 0.0,
-    "percentualLento": 33.3,
-    "totalAcidentes": 2,
+    "percentualLento": 50.0,
+    "totalAcidentes": 3,
     "totalObras": 0,
     "totalCongestionamento": 0,
     "causaPrincipalLentidao": "Acidente",
-    "tempoMedioMinutos": 81.7
+    "tempoMedioMinutos": 85.0
   }
 }
