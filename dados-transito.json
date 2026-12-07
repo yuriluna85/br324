@@ -1,6 +1,6 @@
 {
   "statusGeral": "Fluido",
-  "ultimaAtualizacao": "2026-12-07T06:15:16.718161-03:00",
+  "ultimaAtualizacao": "2026-12-07T20:05:59.657907-03:00",
   "tempoEstimadoMinutos": 75,
   "tempoNormalMinutos": 75,
   "alertas": [
@@ -22,11 +22,12 @@
   ],
   "noticias": [
     {
-      "titulo": "Notícia de Teste: Sem ocorrências graves registradas nas últimas horas",
-      "link": "",
-      "fonte": "Mídias Locais",
-      "data": "2026-12-07T06:15:16.718161-03:00",
-      "resumo": "O tráfego na BR-324 opera sob condições normais nos principais trechos. Não há registros de acidentes severos ou interdições de faixas na rodovia."
+      "titulo": "Motorista fica ferido após carro capotar em Amélia Rodrigues",
+      "link": "https://www.portalsalvadorfm.com.br/bahia/motorista-fica-ferido-apos-carro-capotar-em-amelia-rodrigues/",
+      "fonte": "Portal Salvador FM",
+      "data": "2026-12-07T16:06:07.216414-03:00",
+      "resumo": "Um motorista ficou ferido após o carro em que estava capotar na BR-324, no município de Amélia Rodrigues. O caso aconteceu no domingo (6).",
+      "hoje": true
     }
   ],
   "metricas": {
