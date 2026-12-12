@@ -1,6 +1,6 @@
 {
   "statusGeral": "Fluido",
-  "ultimaAtualizacao": "2026-12-11T14:23:28.128297-03:00",
+  "ultimaAtualizacao": "2026-12-12T05:53:48.922762-03:00",
   "tempoEstimadoMinutos": 75,
   "tempoNormalMinutos": 75,
   "alertas": [
@@ -22,12 +22,11 @@
   ],
   "noticias": [
     {
-      "titulo": "BR-101 e a BR-324 são interditadas em Conceição do Jacuípe nesta quinta e sexta",
-      "link": "https://www.jornalfolhadoestado.com/municipios/br-101-e-a-br-324-sao-interditadas-em-conceicao-do-jacuipe-nesta-quinta-e-sexta/",
-      "fonte": "Folha do Estado da Bahia",
-      "data": "2026-12-11T06:23:33.628812-03:00",
-      "resumo": "Bloqueios acontecem das 6h às 17h para serviços de microrrevestimento asfáltico; DNIT pede atenção redobrada aos motoristas.",
-      "hoje": true
+      "titulo": "Notícia de Teste: Sem ocorrências graves registradas nas últimas horas",
+      "link": "",
+      "fonte": "Mídias Locais",
+      "data": "2026-12-12T05:53:48.922762-03:00",
+      "resumo": "O tráfego na BR-324 opera sob condições normais nos principais trechos. Não há registros de acidentes severos ou interdições de faixas na rodovia."
     }
   ],
   "metricas": {
