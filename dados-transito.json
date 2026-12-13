@@ -1,13 +1,13 @@
 {
-  "statusGeral": "Lento",
-  "ultimaAtualizacao": "2026-12-12T21:45:08.478590-03:00",
-  "tempoEstimadoMinutos": 95,
+  "statusGeral": "Fluido",
+  "ultimaAtualizacao": "2026-12-13T11:00:02.503383-03:00",
+  "tempoEstimadoMinutos": 75,
   "tempoNormalMinutos": 75,
   "alertas": [
     {
       "ponto": "Pedágio de Simões Filho (Km 599)",
-      "status": "Lento",
-      "mensagem": "Lentidão acentuada devido a registro de acidente nas imediações."
+      "status": "Fluido",
+      "mensagem": "Fluxo normal."
     },
     {
       "ponto": "Trecho de Amélia Rodrigues (Km 545)",
@@ -22,39 +22,22 @@
   ],
   "noticias": [
     {
-      "titulo": "RADIO LIDER FM 96,5",
-      "link": "https://www.liderfm965.com.br/noticiaatual/ba_colisao-entre-dois-carros-deixa-quatro-pessoas-feridas-na-br324-na-bahia",
-      "fonte": "liderfm965.com.br",
-      "data": "2026-12-12T12:45:12.308022-03:00",
-      "resumo": "Colisão entre dois carros deixa quatro pessoas feridas na BR-324, na Bahia Brigada Voluntária Anjos Jacuipenses",
-      "hoje": true
-    },
-    {
-      "titulo": "Colisão entre carros deixa quatro pessoas feridas na BR-324, na Bahia",
-      "link": "https://www.google.com/url?opi=89978449&q=CAESqQEBxCJF17O5AEFpvuupLEhTK3yFjN_ZWKLxM01gbbeYxq8c3VpbPDwiQ2dUv0bW8hBdjMKnnEvtdhPlrff0tEQvygBtuMOw2fF3G3tSQ13zIlqjck4YkpQWxmUKllcLYG25HRZSlSraMxV-6Ghac3ZLRbxJ-cFeF-W3ZbgIyiKUPzJkYrSouH0xXWnqvgSpA_b3xE0Z7EIeO1A_JEt_q6ifMAAXQNnAMj1B&sa=U&uoh=3&ved=2ahUKEwj42qPmk8-YAxXsj4kEHX2pBsoQxfQBegQICxAC&usg=AOvVaw2CZ91Yj4Z2VoHNVunZ7Xu8",
-      "fonte": "avozdocampo",
-      "data": "2026-12-12T11:45:12.308033-03:00",
-      "resumo": "Acidente aconteceu em trecho da BR-324, na cidade de Tanquinho. Vítimas foram socorridas pela Brigada Voluntária Anjos Jacuipenses.",
-      "hoje": true
-    },
-    {
-      "titulo": "Colisão entre dois carros deixa quatro pessoas feridas na BR-324, na Bahia",
-      "link": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/12/acidente-deixa-quatro-pessoas-feridas-na-br-324-na-bahia.ghtml",
-      "fonte": "G1",
-      "data": "2026-12-12T11:45:12.307870-03:00",
-      "resumo": "Acidente aconteceu em trecho da BR-324, na cidade de Tanquinho. Vítimas foram socorridas pela Brigada Voluntária Anjos Jacuipenses.",
-      "hoje": true
+      "titulo": "Notícia de Teste: Sem ocorrências graves registradas nas últimas horas",
+      "link": "",
+      "fonte": "Mídias Locais",
+      "data": "2026-12-13T11:00:02.503383-03:00",
+      "resumo": "O tráfego na BR-324 opera sob condições normais nos principais trechos. Não há registros de acidentes severos ou interdições de faixas na rodovia."
     }
   ],
   "metricas": {
     "totalRegistros": 6,
-    "percentualFluido": 50.0,
+    "percentualFluido": 66.7,
     "percentualAtencao": 0.0,
-    "percentualLento": 50.0,
-    "totalAcidentes": 3,
+    "percentualLento": 33.3,
+    "totalAcidentes": 2,
     "totalObras": 0,
     "totalCongestionamento": 0,
     "causaPrincipalLentidao": "Acidente",
-    "tempoMedioMinutos": 85.0
+    "tempoMedioMinutos": 81.7
   }
 }
