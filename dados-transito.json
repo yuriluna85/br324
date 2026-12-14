@@ -1,13 +1,13 @@
 {
-  "statusGeral": "Fluido",
-  "ultimaAtualizacao": "2026-12-14T01:53:39.182276-03:00",
-  "tempoEstimadoMinutos": 75,
+  "statusGeral": "Lento",
+  "ultimaAtualizacao": "2026-12-14T18:52:05.277663-03:00",
+  "tempoEstimadoMinutos": 95,
   "tempoNormalMinutos": 75,
   "alertas": [
     {
       "ponto": "Pedágio de Simões Filho (Km 599)",
-      "status": "Fluido",
-      "mensagem": "Fluxo normal."
+      "status": "Lento",
+      "mensagem": "Lentidão acentuada devido a registro de acidente nas imediações."
     },
     {
       "ponto": "Trecho de Amélia Rodrigues (Km 545)",
@@ -22,22 +22,63 @@
   ],
   "noticias": [
     {
-      "titulo": "Notícia de Teste: Sem ocorrências graves registradas nas últimas horas",
-      "link": "",
-      "fonte": "Mídias Locais",
-      "data": "2026-12-14T01:53:39.182276-03:00",
-      "resumo": "O tráfego na BR-324 opera sob condições normais nos principais trechos. Não há registros de acidentes severos ou interdições de faixas na rodovia."
+      "titulo": "Odebrecht/Mota-Engil e BTG apresentam ofertas em leilão da Rota 2 de Julho",
+      "link": "https://www.google.com/url?opi=89978449&q=CAESwAEBxCJF1_G4sKuQWKyRU6uAiKhlkGDims8lyy2TORbuKbDXsAobGrvtMTVKplsKlxc8Ar-1tLcZ9JEDdNEZ8H8hMZlXnG-EpiOwTWGTa3Zv02kNBbxB-lqfZ1PQF9doI2sdPRlrffUsIjzk-tCHCjSniEyLdWt94VKn3EadMxZ6JpWPkiwnqlTgr69XnTIep3RN3v3CEwlwP-QwPvwyTqMCqwnvF1FopoQThNXRSvdue-ZECvfyYx_iEandjJh_De8&sa=U&uoh=3&ved=2ahUKEwi098_w8NOYAxVXF1kFHeyaBikQxfQBegQIBhAC&usg=AOvVaw1y9ofXWZyg_TGnmUyzT-kU",
+      "fonte": "CNN Brasil",
+      "data": "2026-12-14T16:52:17.462395-03:00",
+      "resumo": "Concessão, que prevê R$ 14,3 bilhões de investimentos, abrange 653 km da BR-116 e da BR-324 na Bahia; certame está prevista para sexta-feira...",
+      "hoje": true
+    },
+    {
+      "titulo": "BR-324 E BR-116 SERÃO LEILOADAS COM R$ 14,3 BI EM INVESTIMENTOS",
+      "link": "https://bahiaeconomica.com.br/destaque-do-dia/br-324-e-br-116-serao-leiloadas-com-r-143-bi-em-investimentos-214086",
+      "fonte": "Bahia Econômica",
+      "data": "2026-12-14T14:52:17.462377-03:00",
+      "resumo": "As rodovias BR-324 e BR-116, na Bahia, serão leiloadas nesta sexta-feira (18), em São Paulo, com previsão de R$ 14,33 bilhões em...",
+      "hoje": true
+    },
+    {
+      "titulo": "Viatura do DNIT é atingida por carro na BR-324 na Bahia",
+      "link": "https://www.google.com/url?opi=89978449&q=CAESnQEBxCJF1ztuDNrcdHtraeVIVe_rE5cmqjJE9owJN8mFV0ZoLJzq8sGCu2lAkMYdCaqBLtnznZmaq2xcbDueFG55gv14YpHPiufYtEfoD2Q46JR3c4vSmuK_Zb6_OzQAZ-oRu9J62gGqK8tkE1DcOp56FnOSt54Vo2MjK-nfJmOHTgZljRg5AhzUV0tStqH3m5UN6Pmha2ha2ocd1S--&sa=U&uoh=3&ved=2ahUKEwi098_w8NOYAxVXF1kFHeyaBikQxfQBegQIBRAC&usg=AOvVaw0hXEexPpsukfOOIovAh_su",
+      "fonte": "avozdocampo",
+      "data": "2026-12-14T12:52:17.462417-03:00",
+      "resumo": "Colisão ocorreu nas proximidades da Vila Bessa, no sentido Feira de Santana.",
+      "hoje": true
+    },
+    {
+      "titulo": "Acidente com três veículos deixa pessoas feridas em Conceição do Jacuípe",
+      "link": "https://www.portalsalvadorfm.com.br/bahia/acidente-com-tres-veiculos-deixa-pessoas-feridas-em-conceicao-do-jacuipe/",
+      "fonte": "Portal Salvador FM",
+      "data": "2026-12-14T12:52:17.462387-03:00",
+      "resumo": "Um grave acidente envolvendo três veículos deixou algumas pessoas feridas, na BR-324, em Conceição do Jacuípe. O caso aconteceu na manhã d.",
+      "hoje": true
+    },
+    {
+      "titulo": "Viatura do DNIT é atingida por carro durante atendimento na BR-324, na Bahia",
+      "link": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/14/viatura-do-dnit-e-atingida-por-carro-durante-atendimento-na-br-324-na-bahia.ghtml",
+      "fonte": "G1",
+      "data": "2026-12-14T12:52:17.462240-03:00",
+      "resumo": "Colisão ocorreu nas proximidades da Vila Bessa, no sentido Feira de Santana.",
+      "hoje": true
+    },
+    {
+      "titulo": "BR-324 e BR-116 vão a leilão nesta sexta (18) com previsão de R$ 14,3 bilhões em investimentos na Bahia",
+      "link": "https://www.google.com/url?opi=89978449&q=CAESzQEBxCJF1-KICkr1f75I8de-k8FcNIhEJwSY5CuncKKNY2xw0XA4pA_VBKyt00_uZKtdMBZ8lDJSdIWSjEeuzMz4FiUdLtUDe6pc7FNVijVnfnNcg_k-s_bm1Avg5q5qETLJpWiC5IQEyUck8qCg_2FNEoL8yIxIw4qELzZ-gyPNVj7a8gIxuOFcVzkP6xpgtM0Oik88JhDUtAeijxbrSky63B3-Diz0aTf64U6vhyaaoM0qr3S31dzU_0cuMgMn_yvLsa5telfSrB49JjU8&sa=U&uoh=3&ved=2ahUKEwi098_w8NOYAxVXF1kFHeyaBikQxfQBegQIDBAC&usg=AOvVaw1NM_W2expwHM9E3yB4DIrp",
+      "fonte": "Alô Alô Bahia",
+      "data": "2026-12-14T11:52:17.462403-03:00",
+      "resumo": "As rodovias BR-324 e BR-116, que eram administradas pela concessionária ViaBahia, serão leiloadas nesta sexta-feira (18), em São Paulo.",
+      "hoje": true
     }
   ],
   "metricas": {
     "totalRegistros": 6,
-    "percentualFluido": 66.7,
+    "percentualFluido": 50.0,
     "percentualAtencao": 0.0,
-    "percentualLento": 33.3,
-    "totalAcidentes": 2,
+    "percentualLento": 50.0,
+    "totalAcidentes": 3,
     "totalObras": 0,
     "totalCongestionamento": 0,
     "causaPrincipalLentidao": "Acidente",
-    "tempoMedioMinutos": 81.7
+    "tempoMedioMinutos": 85.0
   }
 }
