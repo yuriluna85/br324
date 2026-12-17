@@ -1,6 +1,6 @@
 {
   "statusGeral": "Lento",
-  "ultimaAtualizacao": "2026-12-17T10:54:14.131850-03:00",
+  "ultimaAtualizacao": "2026-12-17T15:46:16.755248-03:00",
   "tempoEstimadoMinutos": 95,
   "tempoNormalMinutos": 75,
   "alertas": [
@@ -22,18 +22,26 @@
   ],
   "noticias": [
     {
+      "titulo": "Colisão seguida de capotamento deixa dois feridos e congestiona BR-324 em Salvador",
+      "link": "https://www.google.com/url?opi=89978449&q=CAESyAEBxCJF1-Ld_04SbxPEbN7efZIY5ut7cWemP8aR2d5mWlbWKZhGMCA6Xy5py18gQTAbR3D5YeA4o2z2PsrUBPysU01tFqs17CihgVNAZ_vwbL5yUPhK1_F0MFjB_AAihtFft0oe7onaQuAZdTAUtRPrWvCmgX79zwI6ZYlYQ8ThyPeCrfZYByK_T_nnQ-uRh8tSuxe3xACEMocV4ZDDoHETiLxj9qTuum2WY7aeVcUdzugo_awYFJLceVkQuhZeE-sdFl1x6mb3RA&sa=U&uoh=3&ved=2ahUKEwjgkK_1jNuYAxURkyYFHfvsDXwQxfQBegQIBxAC&usg=AOvVaw3S_GMOMNNGNEsKRLiyDQA4",
+      "fonte": "brado jornal",
+      "data": "2026-12-17T10:46:21.879879-03:00",
+      "resumo": "Dois veículos se envolveram em um acidente na manhã desta quinta-feira (17), no km 624 da BR-324, em Salvador. A ocorrência deixou duas...",
+      "hoje": true
+    },
+    {
       "titulo": "VÍDEO: Carro capota e deixa trânsito congestionado na BR-324 em direção a Avenida Bonocô",
-      "link": "https://www.google.com/url?opi=89978449&q=CAESwwEBxCJF13HV4kHdcfAoUFJznA9A-zTIh1zKk-z03eQeeegOFbICed3JoJqQsCniNhjNlKwNC10qkwk8K2cMi_06P9octOjnrGoJlGkZOnf7DhvfIEm6O4mKdmCCJSvjGyrUZ9zn5lchHE0C5pvBfjIGm7MCZfKEvEkCGFaqOP7QQiR4Tnf9XPCM5DKBFEre5TPJRrvNpjg72rmohh8ggte-tR0mDZYjvKMRyoE2tMWo1BaY-LWWv9pb9AtkwFdBBeqaPn0&sa=U&uoh=3&ved=2ahUKEwjN87PWy9qYAxWRtokEHYV8CzwQxfQBegQIBxAC&usg=AOvVaw14xvgafZR3SJwNix6PhwMJ",
+      "link": "https://www.google.com/url?opi=89978449&q=CAESwwEBxCJF15HTqyAS8TPGV8ertKB0Fz335NyYLNoLc_ZE2Uct4W9axcdI6WaVHjhfnrZ79sp2ThKd3JLAhg8DbY1dSXfrY1U9dhaR4UXnZvZbpBSg3MMBmcl5VuVau_tz9ieJ7TL-q6xf7kFETwlE7UOhq-9qq_mGt5t1xYzpcq31NuWzgbSm8hWR2c8MFdyb17TBK1C0rA3LZFRtLAb5uUND15wFnWc5xsuHAxuPPTjax7HE3eHZy63EtTnOu-UPOEEUoIs&sa=U&uoh=3&ved=2ahUKEwjgkK_1jNuYAxURkyYFHfvsDXwQxfQBegQICRAC&usg=AOvVaw2RI_S2BKBq1KkAztj_m8Nl",
       "fonte": "Bahia Notícias",
-      "data": "2026-12-17T07:54:28.445228-03:00",
+      "data": "2026-12-17T07:46:21.879909-03:00",
       "resumo": "Um carro capotou na BR-324, em Salvador, na manhã desta quinta-feira (17). O acidente ocorreu no sentido Avenida Bonocô, na altura da...",
       "hoje": true
     },
     {
       "titulo": "Colisão na BR-324 termina com carro capotado",
-      "link": "https://www.google.com/url?opi=89978449&q=CAESggEBxCJF1_FD4WOqiD9tQ4y2Q-atIgeuMcOP95bW2-Ri6PWUQmFadn4Krw3OTYG0nN700fkNc_nrrZGJ9PUI6bb9r9IczvLTgv3WcnRtM47GdZgnVeJt0CUWzPLN-hRzEN47OfHYhD2gOa3ibTDaQ5QXbxwZx7K__ydvQh00_GXdeisU&sa=U&uoh=3&ved=2ahUKEwjN87PWy9qYAxWRtokEHYV8CzwQxfQBegQIBBAC&usg=AOvVaw1BpuQ7OdRjLgeLRzT7qgCZ",
+      "link": "https://www.google.com/url?opi=89978449&q=CAESggEBxCJF13bq84uHDmSeTeyjXR8BdQBJM3yF5gBX0XR6yWBT6pYSNEb5_dlhBbB8HXbGdpBI36kkn8-ncu0eHNOgoJfPa6j5y5SrJdlhhLn8ekaic-xjdjG2-J2yrSQ_Rhenbf8kq8VJQIB0H5wH2nfTULEHy3vcefR_omLVNOXtN2KO&sa=U&uoh=3&ved=2ahUKEwjgkK_1jNuYAxURkyYFHfvsDXwQxfQBegQICBAC&usg=AOvVaw2zrmXHZE9yAHcKI2onOJTC",
       "fonte": "bahia.ba",
-      "data": "2026-12-17T07:54:28.445216-03:00",
+      "data": "2026-12-17T07:46:21.879894-03:00",
       "resumo": "Carro capota após ser atingido na traseira por outro veículo na BR-324, em Salvador. Acidente provocou lentidão na região da Brasilgás.",
       "hoje": true
     },
@@ -41,7 +49,7 @@
       "titulo": "Carro capota na BR-324 e forma longo congestionamento na rodovia",
       "link": "https://www.portalsalvadorfm.com.br/salvador/carro-capota-na-br-324-e-forma-longe-congestionamento-na-rodovia/",
       "fonte": "Portal Salvador FM",
-      "data": "2026-12-17T07:54:28.445199-03:00",
+      "data": "2026-12-17T07:46:21.879872-03:00",
       "resumo": "Um acidente envolvendo dois veículos terminou com o capotamento de um carro. O acidente aconteceu na manhã desta quinta-feira (17),...",
       "hoje": true
     },
@@ -49,7 +57,7 @@
       "titulo": "Capotamento na BR-324 deixa feridos e provoca congestionamento em Salvador",
       "link": "https://www.correio24horas.com.br/salvador/capotamento-na-br-324-deixa-feridos-e-provoca-congestionamento-em-salvador-1226",
       "fonte": "Jornal Correio",
-      "data": "2026-12-17T07:54:28.445047-03:00",
+      "data": "2026-12-17T07:46:21.879706-03:00",
       "resumo": "Um acidente envolvendo dois carros deixou duas pessoas feridas e provoca congestionamento na BR-324, em Salvador, na manhã desta...",
       "hoje": true
     }
