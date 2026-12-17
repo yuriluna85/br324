@@ -1,13 +1,13 @@
 {
-  "statusGeral": "Fluido",
-  "ultimaAtualizacao": "2026-12-17T03:47:10.163153-03:00",
-  "tempoEstimadoMinutos": 75,
+  "statusGeral": "Lento",
+  "ultimaAtualizacao": "2026-12-17T10:54:14.131850-03:00",
+  "tempoEstimadoMinutos": 95,
   "tempoNormalMinutos": 75,
   "alertas": [
     {
       "ponto": "Pedágio de Simões Filho (Km 599)",
-      "status": "Fluido",
-      "mensagem": "Fluxo normal."
+      "status": "Lento",
+      "mensagem": "Lentidão acentuada devido a registro de acidente nas imediações."
     },
     {
       "ponto": "Trecho de Amélia Rodrigues (Km 545)",
@@ -22,22 +22,47 @@
   ],
   "noticias": [
     {
-      "titulo": "Notícia de Teste: Sem ocorrências graves registradas nas últimas horas",
-      "link": "",
-      "fonte": "Mídias Locais",
-      "data": "2026-12-17T03:47:10.163153-03:00",
-      "resumo": "O tráfego na BR-324 opera sob condições normais nos principais trechos. Não há registros de acidentes severos ou interdições de faixas na rodovia."
+      "titulo": "VÍDEO: Carro capota e deixa trânsito congestionado na BR-324 em direção a Avenida Bonocô",
+      "link": "https://www.google.com/url?opi=89978449&q=CAESwwEBxCJF13HV4kHdcfAoUFJznA9A-zTIh1zKk-z03eQeeegOFbICed3JoJqQsCniNhjNlKwNC10qkwk8K2cMi_06P9octOjnrGoJlGkZOnf7DhvfIEm6O4mKdmCCJSvjGyrUZ9zn5lchHE0C5pvBfjIGm7MCZfKEvEkCGFaqOP7QQiR4Tnf9XPCM5DKBFEre5TPJRrvNpjg72rmohh8ggte-tR0mDZYjvKMRyoE2tMWo1BaY-LWWv9pb9AtkwFdBBeqaPn0&sa=U&uoh=3&ved=2ahUKEwjN87PWy9qYAxWRtokEHYV8CzwQxfQBegQIBxAC&usg=AOvVaw14xvgafZR3SJwNix6PhwMJ",
+      "fonte": "Bahia Notícias",
+      "data": "2026-12-17T07:54:28.445228-03:00",
+      "resumo": "Um carro capotou na BR-324, em Salvador, na manhã desta quinta-feira (17). O acidente ocorreu no sentido Avenida Bonocô, na altura da...",
+      "hoje": true
+    },
+    {
+      "titulo": "Colisão na BR-324 termina com carro capotado",
+      "link": "https://www.google.com/url?opi=89978449&q=CAESggEBxCJF1_FD4WOqiD9tQ4y2Q-atIgeuMcOP95bW2-Ri6PWUQmFadn4Krw3OTYG0nN700fkNc_nrrZGJ9PUI6bb9r9IczvLTgv3WcnRtM47GdZgnVeJt0CUWzPLN-hRzEN47OfHYhD2gOa3ibTDaQ5QXbxwZx7K__ydvQh00_GXdeisU&sa=U&uoh=3&ved=2ahUKEwjN87PWy9qYAxWRtokEHYV8CzwQxfQBegQIBBAC&usg=AOvVaw1BpuQ7OdRjLgeLRzT7qgCZ",
+      "fonte": "bahia.ba",
+      "data": "2026-12-17T07:54:28.445216-03:00",
+      "resumo": "Carro capota após ser atingido na traseira por outro veículo na BR-324, em Salvador. Acidente provocou lentidão na região da Brasilgás.",
+      "hoje": true
+    },
+    {
+      "titulo": "Carro capota na BR-324 e forma longo congestionamento na rodovia",
+      "link": "https://www.portalsalvadorfm.com.br/salvador/carro-capota-na-br-324-e-forma-longe-congestionamento-na-rodovia/",
+      "fonte": "Portal Salvador FM",
+      "data": "2026-12-17T07:54:28.445199-03:00",
+      "resumo": "Um acidente envolvendo dois veículos terminou com o capotamento de um carro. O acidente aconteceu na manhã desta quinta-feira (17),...",
+      "hoje": true
+    },
+    {
+      "titulo": "Capotamento na BR-324 deixa feridos e provoca congestionamento em Salvador",
+      "link": "https://www.correio24horas.com.br/salvador/capotamento-na-br-324-deixa-feridos-e-provoca-congestionamento-em-salvador-1226",
+      "fonte": "Jornal Correio",
+      "data": "2026-12-17T07:54:28.445047-03:00",
+      "resumo": "Um acidente envolvendo dois carros deixou duas pessoas feridas e provoca congestionamento na BR-324, em Salvador, na manhã desta...",
+      "hoje": true
     }
   ],
   "metricas": {
     "totalRegistros": 6,
-    "percentualFluido": 66.7,
+    "percentualFluido": 50.0,
     "percentualAtencao": 0.0,
-    "percentualLento": 33.3,
-    "totalAcidentes": 2,
+    "percentualLento": 50.0,
+    "totalAcidentes": 3,
     "totalObras": 0,
     "totalCongestionamento": 0,
     "causaPrincipalLentidao": "Acidente",
-    "tempoMedioMinutos": 81.7
+    "tempoMedioMinutos": 85.0
   }
 }
