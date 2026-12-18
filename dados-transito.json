@@ -1,13 +1,13 @@
 {
-  "statusGeral": "Lento",
-  "ultimaAtualizacao": "2026-12-17T22:52:37.671651-03:00",
-  "tempoEstimadoMinutos": 95,
+  "statusGeral": "Fluido",
+  "ultimaAtualizacao": "2026-12-18T04:33:08.101283-03:00",
+  "tempoEstimadoMinutos": 75,
   "tempoNormalMinutos": 75,
   "alertas": [
     {
       "ponto": "Pedágio de Simões Filho (Km 599)",
-      "status": "Lento",
-      "mensagem": "Lentidão acentuada devido a registro de acidente nas imediações."
+      "status": "Fluido",
+      "mensagem": "Fluxo normal."
     },
     {
       "ponto": "Trecho de Amélia Rodrigues (Km 545)",
@@ -22,55 +22,22 @@
   ],
   "noticias": [
     {
-      "titulo": "Mãe receberá indenização e pensão após morte do filho na BR-324",
-      "link": "https://www.google.com/url?opi=89978449&q=CAESlQEBxCJF16WjjkRN60kuKbt6EZDKvsFzvGsjuye44adX34vGaAwnjqp69plfsU3DOg0QV1lg_2J2t6w-HJBe1L9c3DbcHe1C1GM-VSOtKoCbq54ZUwN2kLTvsouEWfcsVGYOoJbfV9stk39OZne1psKqhYM1qaM_CfPdYNgdS3-dXOI5TePMwd8hXT1jLcj3ifwG3_HLSg&sa=U&uoh=3&ved=2ahUKEwi0xr-d7NuYAxXkC4AAHR0pHb0QxfQBegQIBBAC&usg=AOvVaw0yZI0uuMxYtxanXil6uqe0",
-      "fonte": "bahia.ba",
-      "data": "2026-12-17T15:52:46.687494-03:00",
-      "resumo": "Justiça determina indenização de R$ 120 mil e pagamento de pensão à mãe que perdeu o filho em acidente na BR-324.",
-      "hoje": true
-    },
-    {
-      "titulo": "Colisão seguida de capotamento deixa dois feridos e congestiona BR-324 em Salvador",
-      "link": "https://www.google.com/url?opi=89978449&q=CAESyQEBxCJF16A0RPaxlwyAHhX_TmD3mFE03f3zn4Pphk_6YpNIWi02N1BpK0G5fj-u9uLE8T3Y7r9z-K2AZZDdSRdJshflhGA-drTWWZpMBZ-7qWs6Xj4-kzMyteOqgScvwpdPAaS9Ztjc7hWWHvb_Ditzo1zSNCjVSGB06opMcw5m8XbQa-vBxGuP488lewskLivRklkDDWb7a_S89fTyilF6f6AMkavDU4ccvptl8Xze_i_RmE83Apo8lpXlv9JMXGoPTD63KHN8_oo&sa=U&uoh=3&ved=2ahUKEwi0xr-d7NuYAxXkC4AAHR0pHb0QxfQBegQIBRAC&usg=AOvVaw0ViQdF9ueOkFP5CubK1bWq",
-      "fonte": "brado jornal",
-      "data": "2026-12-17T09:52:46.687488-03:00",
-      "resumo": "Dois veículos se envolveram em um acidente na manhã desta quinta-feira (17), no km 624 da BR-324, em Salvador. A ocorrência deixou duas...",
-      "hoje": true
-    },
-    {
-      "titulo": "VÍDEO: Carro capota e deixa trânsito congestionado na BR-324 em direção a Avenida Bonocô",
-      "link": "https://www.google.com/url?opi=89978449&q=CAESxAEBxCJF18mz3DHdlaf0vZ06-V9C0XJHWv-2Meo3ajLuZS-YD8FBeA-d7yPJ4-ZOtqHYBFRpmetCWMZ92lMSl5HQBp_DG0lMdBp_GLXIjNhH-yEo5CuJxUQ9YYKBhWRjn7Km_wItsWKvIg8idqpffyu85iVhNBnfcTimknVBsXIzVOMjmMEhGb1tIwD9LPwqIOAWprwsAdbcFQbGmVzVGyWs5LssVrlkfrxvqbR3gdrpjKlb9Rajo85S0rCVkIpIJlG9IzNh&sa=U&uoh=3&ved=2ahUKEwi0xr-d7NuYAxXkC4AAHR0pHb0QxfQBegQIBxAC&usg=AOvVaw2YtsGTgdd7Si0Dp4uu_enX",
-      "fonte": "Bahia Notícias",
-      "data": "2026-12-17T07:52:46.687500-03:00",
-      "resumo": "Um carro capotou na BR-324, em Salvador, na manhã desta quinta-feira (17). O acidente ocorreu no sentido Avenida Bonocô, na altura da...",
-      "hoje": true
-    },
-    {
-      "titulo": "Carro capota na BR-324 e forma longo congestionamento na rodovia",
-      "link": "https://www.google.com/url?opi=89978449&q=CAESqgEBxCJF1_Xv_snPW-Sv9_3NOTif5vu2ir5UPeU1m-o8n6_lkx0g8XAwvzN66HiTfgm_d8gcPO8CJ-MLwqYgWzuF5FVYgojNbE8wAOZzzt5tp_eFwMIIRPw7ls4meyuNmNxCbz8qQR6kDOXDZofWANpzOmM61Yiys05YkoIgrvuk1fjPGQUjYh3fAAoO_b4X8CxdWfb76iSXVxzS8kjst7VIr0TnjecyI6j4bg&sa=U&uoh=3&ved=2ahUKEwi0xr-d7NuYAxXkC4AAHR0pHb0QxfQBegQIDRAC&usg=AOvVaw3CaeFtCZRN43BK9YclHy4f",
-      "fonte": "Portal Salvador FM",
-      "data": "2026-12-17T07:52:46.687475-03:00",
-      "resumo": "Um acidente envolvendo dois veículos terminou com o capotamento de um carro. O acidente aconteceu na manhã desta quinta-feira (17),...",
-      "hoje": true
-    },
-    {
-      "titulo": "Capotamento na BR-324 deixa feridos e provoca congestionamento em Salvador",
-      "link": "https://www.correio24horas.com.br/salvador/capotamento-na-br-324-deixa-feridos-e-provoca-congestionamento-em-salvador-1226",
-      "fonte": "Jornal Correio",
-      "data": "2026-12-17T07:52:46.687312-03:00",
-      "resumo": "Um acidente envolvendo dois carros deixou duas pessoas feridas e provoca congestionamento na BR-324, em Salvador, na manhã desta...",
-      "hoje": true
+      "titulo": "Notícia de Teste: Sem ocorrências graves registradas nas últimas horas",
+      "link": "",
+      "fonte": "Mídias Locais",
+      "data": "2026-12-18T04:33:08.101283-03:00",
+      "resumo": "O tráfego na BR-324 opera sob condições normais nos principais trechos. Não há registros de acidentes severos ou interdições de faixas na rodovia."
     }
   ],
   "metricas": {
     "totalRegistros": 6,
-    "percentualFluido": 50.0,
+    "percentualFluido": 66.7,
     "percentualAtencao": 0.0,
-    "percentualLento": 50.0,
-    "totalAcidentes": 3,
+    "percentualLento": 33.3,
+    "totalAcidentes": 2,
     "totalObras": 0,
     "totalCongestionamento": 0,
     "causaPrincipalLentidao": "Acidente",
-    "tempoMedioMinutos": 85.0
+    "tempoMedioMinutos": 81.7
   }
 }
