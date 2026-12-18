@@ -1,6 +1,6 @@
 {
   "statusGeral": "Fluido",
-  "ultimaAtualizacao": "2026-12-18T04:33:08.101283-03:00",
+  "ultimaAtualizacao": "2026-12-18T11:31:22.691624-03:00",
   "tempoEstimadoMinutos": 75,
   "tempoNormalMinutos": 75,
   "alertas": [
@@ -22,11 +22,12 @@
   ],
   "noticias": [
     {
-      "titulo": "Notícia de Teste: Sem ocorrências graves registradas nas últimas horas",
-      "link": "",
-      "fonte": "Mídias Locais",
-      "data": "2026-12-18T04:33:08.101283-03:00",
-      "resumo": "O tráfego na BR-324 opera sob condições normais nos principais trechos. Não há registros de acidentes severos ou interdições de faixas na rodovia."
+      "titulo": "Será realizado nesta sexta (18) o leilão da Rota 2 de Julho, que vai escolher a empresa responsável pela administração de trechos das rodovias BR-116 e BR-324, na Bahia. A sessão está marcada para as 10h, na B3, em São Paulo. Como apurado pelo col",
+      "link": "https://www.instagram.com/reel/DhFtQ7RAsI9/",
+      "fonte": "Instagram",
+      "data": "2026-12-18T09:31:27.475000-03:00",
+      "resumo": "há 2 horas",
+      "hoje": true
     }
   ],
   "metricas": {
