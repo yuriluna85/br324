@@ -1,6 +1,6 @@
 {
   "statusGeral": "Fluido",
-  "ultimaAtualizacao": "2026-12-18T11:31:22.691624-03:00",
+  "ultimaAtualizacao": "2026-12-18T16:22:45.056963-03:00",
   "tempoEstimadoMinutos": 75,
   "tempoNormalMinutos": 75,
   "alertas": [
@@ -22,11 +22,59 @@
   ],
   "noticias": [
     {
+      "titulo": "Warehouse Infra vence leilão da BR-324 e promete R$ 23,4 bilhões em investimentos",
+      "link": "https://www.google.com/url?opi=89978449&q=CAESuAEBxCJF1_DwS6cIrnOQvytnRjrUxt9rrTyo4ZIHZ-sGG4MWo_cfYkQeyiual6DoOKnerY_2z_ERPPlcXxkMGHHkWEMu9EPoUMv67ln2vef2l6jUBjUI_bcASMGwiHQ59irlc4WeG47RguJb1GRaZ_FlTSNbIQYl2HvBH6SbKfudImivmmpYiNLN1hPyj9JHPGKIasVI9RWfKdpPuAx7oUbBM5tAQbZeDyd3YRb_MaC59DSPR8AaNEIw&sa=U&uoh=3&ved=2ahUKEwj_6qH31t2YAxWYl2oFHU7KKmIQxfQBegQICxAC&usg=AOvVaw2mJmvDoQeQRdQiCL2hZx02",
+      "fonte": "Jornal da Mídia",
+      "data": "2026-12-18T15:52:48.830582-03:00",
+      "resumo": "A Agência Nacional de Transportes Terrestres (ANTT) realizou, nesta sexta-feira (18/12), na sede da B3, em São Paulo (SP), o leilão da Rota...",
+      "hoje": true
+    },
+    {
+      "titulo": "BR-324 e BR-116 terão nova concessionária após leilão na Bahia - iBahia",
+      "link": "https://www.google.com/url?opi=89978449&q=CAESqwEBxCJF13B8ReBd8HNxI3BrailIlAr-_duWvUpKHjxsUKn6fiKsLi2jbPGZCjMK3aWBhxDa-fRUF-8spPwmNFEuwIYid3eWRyrqQIyRqPg5ZFtulLsDYjajQQO9Ul7YpmBEcFKgVA-KyZlX8jWgOTTaCXXe4YnTGqzySD37vKcXKP4dxqipVGhF0X1jvXJmwwtHaYtBBBYb1GJR4yFhCY3nBf9e43wdvv0BiUA&sa=U&uoh=3&ved=2ahUKEwj_6qH31t2YAxWYl2oFHU7KKmIQxfQBegQICRAC&usg=AOvVaw1dEAYMASMLhB3rk6xi2H8K",
+      "fonte": "iBahia",
+      "data": "2026-12-18T15:48:48.830593-03:00",
+      "resumo": "Warehouse Infra Rodovias venceu o certame realizado em São Paulo nesta sexta-feira (18) e assumirá a gestão de 653,3 km de estradas na...",
+      "hoje": true
+    },
+    {
+      "titulo": "BR-324 e BR-116 terão nova concessionária na Bahia",
+      "link": "https://www.google.com/url?opi=89978449&q=CAESoQEBxCJF17rY1sa7_LL4W6hQ5hFWOmGNqYuZNz6vXe6mt7mHQ1k8wzbTFhdwCy8Z29Fv1sTNEGh4oqdnJwk0jqII1KH8RnmXrw9oG6L0mgvKqFxorL-IYcQPUNm8UTe2Xc1N3xW_NtgUzbzflhoXEONgfwLrKj6WIR9o3hCKpdAjrJRdo7PksiqDYNJPkbQyEfKu1Q6KWiR3-b54Ez_kE8PwhA&sa=U&uoh=3&ved=2ahUKEwj_6qH31t2YAxWYl2oFHU7KKmIQxfQBegQIBBAC&usg=AOvVaw2N4DtvtsK0VPBUTEtGHxTv",
+      "fonte": "Correio do Povo Penedo",
+      "data": "2026-12-18T15:44:48.830562-03:00",
+      "resumo": "A Warehouse Infra Rodovias venceu o leilão que definiu a nova concessionária de trechos das rodovias BR-324 e BR-116, na Bahia.",
+      "hoje": true
+    },
+    {
+      "titulo": "Consórcio ligado ao BTG Pactual vence leilão das BR-324 e BR-116",
+      "link": "https://www.google.com/url?opi=89978449&q=CAESmgEBxCJF1647FzQiin8_LvhhSKoY4NFNnGTz97ghE-vcyf7sokdRRVoyzAe09YDnv12lxaUUI5nHg8FOxVsaZEEsuy1zWA_zb3TNjftsmXJFrG_SwOJx8UOGAImvwsjq2CapMxiphrs7TSsZMcoHO6ALeq4Szh_x4TtN5goVNepfGZ7FzeNNd28DGLAAJd_Q3nnW4Tj4-eCnuaJ5&sa=U&uoh=3&ved=2ahUKEwj_6qH31t2YAxWYl2oFHU7KKmIQxfQBegQIDBAC&usg=AOvVaw3XiXmsLDm6DjOsbUAjs2WI",
+      "fonte": "MundoBA",
+      "data": "2026-12-18T14:22:48.830598-03:00",
+      "resumo": "Warehouse Infra Rodovias S.A. assumirá trecho de 653,3 km por 30 anos com previsão de R$ 14,3 bilhões em investimentos.",
+      "hoje": true
+    },
+    {
+      "titulo": "BR-324 e BR-116 terão nova concessionária após leilão na Bahia",
+      "link": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/18/br-324-e-br-116-terao-nova-concessionaria-apos-leilao-na-bahia.ghtml",
+      "fonte": "G1",
+      "data": "2026-12-18T14:22:48.830403-03:00",
+      "resumo": "Warehouse Infra Rodovias ficará responsável pela administração de trechos das rodovias BR-324 e BR-116. A previsão é que a empresa assuma a...",
+      "hoje": true
+    },
+    {
+      "titulo": "BTG PACTUAL VENCE LEILÃO DAS RODOVIAS BR-116 E BR-324",
+      "link": "https://www.google.com/url?opi=89978449&q=CAESpgEBxCJF1xKUihVECtkggzDPjNJ5dd7vnj0PD8tb6hj79rvntSyqb4JRmLgh9X1vqvjAH9S8A5-jx8rfFmevRR-DRkkuUzXJzf-7zZzs9EI0ycn2Wg7WlzGlZHLh84wnkE4XOw-HS0J6IpeHebfLdk2IxQjiPge_I3ao-vxKmWmc7F9ZWeBbXQOGf6bwQGBpalnxrE6od328Zmejv8Sllt2abn2TAgfV&sa=U&uoh=3&ved=2ahUKEwj_6qH31t2YAxWYl2oFHU7KKmIQxfQBegQIDRAC&usg=AOvVaw2x5kXqaDsiXUQSLDLhSJpA",
+      "fonte": "Bahia Econômica",
+      "data": "2026-12-18T11:22:48.830555-03:00",
+      "resumo": "BTG Pactual vence leilão da BR-116 e BR-324, assumindo investimento de R$ 23,4 bilhões em infraestrutura. Conheça os detalhes e novidades no...",
+      "hoje": true
+    },
+    {
       "titulo": "Será realizado nesta sexta (18) o leilão da Rota 2 de Julho, que vai escolher a empresa responsável pela administração de trechos das rodovias BR-116 e BR-324, na Bahia. A sessão está marcada para as 10h, na B3, em São Paulo. Como apurado pelo col",
-      "link": "https://www.instagram.com/reel/DhFtQ7RAsI9/",
+      "link": "https://www.google.com/url?opi=89978449&q=CAESZwHEIkXXw2J4LDhNlfZ3EtZxQ_Gz75UeNNP5KHHzDmzG0cG06ySwqi3cwVRoXfKA1v-o9cnd1IzZRLhJ3QWAiZ9mgWo_zk7gkUqD9qpucwboXggPTeuwdSBBxCwnRVpZ9Z1CYuThQmA&sa=U&uoh=3&ved=2ahUKEwj_6qH31t2YAxWYl2oFHU7KKmIQxfQBegQIBxAC&usg=AOvVaw1riit-sLNrdfyf--KkE77D",
       "fonte": "Instagram",
-      "data": "2026-12-18T09:31:27.475000-03:00",
-      "resumo": "há 2 horas",
+      "data": "2026-12-18T09:22:48.830575-03:00",
+      "resumo": "há 7 horas",
       "hoje": true
     }
   ],
