@@ -1,6 +1,6 @@
 {
   "statusGeral": "Fluido",
-  "ultimaAtualizacao": "2026-12-18T19:57:01.158081-03:00",
+  "ultimaAtualizacao": "2026-12-18T22:51:07.185672-03:00",
   "tempoEstimadoMinutos": 75,
   "tempoNormalMinutos": 75,
   "alertas": [
@@ -23,58 +23,58 @@
   "noticias": [
     {
       "titulo": "Warehouse Infra vence leilão da BR-324 e promete R$14,33 bilhões em investimentos",
-      "link": "https://www.google.com/url?opi=89978449&q=CAESuAEBxCJF1-iSRayWd8lOyThokWW43gnstjSJ7pO6xMqJxTxzno0YxpVQnlAIxg9c_CDGm94m8jmHF6V6M54t3MlrQOLVEFvtWQ605Dydz5KlQOs4EynCvX1KLW6yIbzpPoVlsZcsG9luloU-pnRR4CAdmCccM3qQKf_U-lwMEmzEXHIosddFeNNBNxuom80CzU7-ItChypZNKTs-JyKErG6G1CZs1sMHwnapAA8znn5uW_yg9TNXsF4R&sa=U&uoh=3&ved=2ahUKEwjujPPpht6YAxUwkYkEHREJGbkQxfQBegQICRAC&usg=AOvVaw3dyXywNXfCTskb1yzMGh5q",
+      "link": "https://www.google.com/url?opi=89978449&q=CAEStwEBxCJF19S4g20T0dOEfRHIPyIAtSkbs6apVmTcA7PXp3Odk4DKeEdZDRWmKg7DG5cblTCyAIQrSByzc3C-XAc7NATdDEjOo1UfuRzrcbkq7DeIbCodQzBtfT7kbmOrJl5CZo02CS5pL5JZv9Gnnu83rRwtWgdlqrRQPUxOvS_zyDrQoXNCGX-I4dCfsRX7wvV2mkWzJqCTyJ0kRK2ayemw4zuQmvnZEar3Qvd2aIH5TaqjkgzgbDE&sa=U&uoh=3&ved=2ahUKEwjbubLerd6YAxUffjABHRCYGK4QxfQBegQIBRAC&usg=AOvVaw3i3_-MYoUe6L_v3uqZOJ-8",
       "fonte": "Jornal da Mídia",
-      "data": "2026-12-18T19:15:05.726793-03:00",
+      "data": "2026-12-18T18:51:11.220273-03:00",
       "resumo": "A Agência Nacional de Transportes Terrestres (ANTT) realizou, nesta sexta-feira (18/12), na sede da B3, em São Paulo (SP), o leilão da Rota...",
       "hoje": true
     },
     {
       "titulo": "NO LEILÃO DA BR.324/116, BTG REDUZIU O PEDÁGIO EM QUASE 20%. VEJA O VALOR",
-      "link": "https://www.google.com/url?opi=89978449&q=CAEStQEBxCJF1zA2CTqDle4RHqlCpUHr9vacSf8Fc-eOlljgV5FB0pBP2a04s6Zmvf3bvr-iiP1Epkz9xI7vZiphuTULM9Va8L_BRKNTB_bPQnShLZQey7_Vd8l9J4udar8s9uSZQto0LiuSehQ9n-agQq8RtQmOXwkqq57qPZRYUeH6fv-2vZr-H4-eIIIQgzqxTSy1xzSyGwYvGgR_POSXhQbhnmEDaoJpLSWO38yZ98PNFiqHrp_n&sa=U&uoh=3&ved=2ahUKEwjujPPpht6YAxUwkYkEHREJGbkQxfQBegQIBBAC&usg=AOvVaw0cLhNvavt0n4G9hND_vhjJ",
+      "link": "https://www.google.com/url?opi=89978449&q=CAEStAEBxCJF19pxTH_X-FoomPCXyDHz7FkVNsHhrwS077xG35uyt9Lq76QY8AokyxagYh3ngi2gxgnQE2KVr9VWR3HwUhk5jKoBM8qklLPBvxIlPTyWyuvb0g2bFTILoIsb00ZbKv4WeiKhywKPn9CdD014oPr9c-8ppQ4DhhqWeQ9xV8v_ZjdQQFnIaE0dJHjEt65_YFc4LVO31htnhIWZT9Nm4k2_LZB0MVSD1cYa4fJIaaI4ij0&sa=U&uoh=3&ved=2ahUKEwjbubLerd6YAxUffjABHRCYGK4QxfQBegQIChAC&usg=AOvVaw2vAa_UpRgrvNHlMONcPj8B",
       "fonte": "Bahia Econômica",
-      "data": "2026-12-18T17:57:05.726782-03:00",
+      "data": "2026-12-18T17:51:11.220250-03:00",
       "resumo": "A BTG, através da Warehouse Infra Rodovias, ganhou a concessão rodoviária Rota Dois de Julho, na Bahia, que inclui a BR 324, Salvador/Feira...",
       "hoje": true
     },
     {
       "titulo": "Empresa vence leilão e vai administrar BR-116 e BR-324 na Bahia por 30 anos",
-      "link": "https://www.google.com/url?opi=89978449&q=CAEStAEBxCJF14vFGglJ89zQnHoQexHVMX5djcJn43PUKbMROewEZdvKTZ32LvRTnjX_fyujcKwyfmcBSQitkhKZHNh2euoUNwd0YLoiEhm9yvSzzDZbzW6_4Hul4RO0pLVSCT9VoWR_HTRSgkznTwcoqVcloNLa9-Y1OB4rZTfC_zovEvVnzJS2YBWoQz_wpGQnXsGXN-qxRUKhEgOI1rvjWkBWKAKAwPwq1tn8xw_q001fj2Od6eE&sa=U&uoh=3&ved=2ahUKEwjujPPpht6YAxUwkYkEHREJGbkQxfQBegQIBhAC&usg=AOvVaw3umoQbkoGvqj45Lx95LlQr",
+      "link": "https://www.google.com/url?opi=89978449&q=CAESswEBxCJF14kHsiKu_4El21GzlY7BbZHW1uq1PR-F-34LtNyAxyDk8q77B9g3FkIQoL99eIkWG4Qhz0f9tUEZ6HzomK3u9er53RRtkJ4tOunkvk9uysVryMJonYSN-Dhf5Eh2jc0obmEKzd_1Z-09g8SJCX5bajfxlXO0N5exLi5qoSpZKW2ZI1WMOLqgfnCWQ_KB2l15PEQLdp4P8uL0SZIBk_GrdI1_WsiEGgnqp5gTHeeWgQ&sa=U&uoh=3&ved=2ahUKEwjbubLerd6YAxUffjABHRCYGK4QxfQBegQIBBAC&usg=AOvVaw2G6yDwwNTKj_0JIvry5et3",
       "fonte": "Alô Alô Bahia",
-      "data": "2026-12-18T16:57:05.726799-03:00",
+      "data": "2026-12-18T16:51:11.220283-03:00",
       "resumo": "A empresa Warehouse Infra Rodovias S.A. venceu, nesta sexta-feira (18), o leilão da Rota 2 de Julho, que concede à iniciativa privada a...",
       "hoje": true
     },
     {
       "titulo": "Caminhão tomba na BR-324 e vítima fica presa às ferragens",
-      "link": "https://www.google.com/url?opi=89978449&q=CAESoAEBxCJF16HPTOfmQ2OhTizJzF31rjE1eb3YxTYwRrNJUAXU8b6RQUs9Qa3r0uFtRkOWEkJLh048sRXWnJXaWhtKRUi1_YRssrkhDyScpxqfTH3I2KZSVVXUb1iHrS-kA1GQyHaChCtK78N8Dyebk12T8QenBcPDeDnDMf46qpTQhb_mvGRi1J38Fb9M66agbF1LrXX4dwEoWEpdvrxGunYH&sa=U&uoh=3&ved=2ahUKEwjujPPpht6YAxUwkYkEHREJGbkQxfQBegQIBxAC&usg=AOvVaw34Dx8clKfpZkREzquJbL_W",
+      "link": "https://www.google.com/url?opi=89978449&q=CAESnwEBxCJF18OEnkRS-9bD2JTCjINLDUYL2KCidvqltHsThP-_xoLOIeMsmgsPqp-UU6l5qMU_ci-_clCKRNoq2I3qjorXn-5fF3eRgkS3uc7dTYkfCe8lMuyUde2h25KsbZOo-TNy79H7voUmEHObPrnAc_twuNO-r5r4FOZu8Jo72lqi4HRr9tM0Ufp9lGT9rW2rxDbopG578mL9VXEhTb0&sa=U&uoh=3&ved=2ahUKEwjbubLerd6YAxUffjABHRCYGK4QxfQBegQICxAC&usg=AOvVaw3FCgAqpOd47RcqNolI-J3e",
       "fonte": "Portal Salvador FM",
-      "data": "2026-12-18T15:57:05.726805-03:00",
+      "data": "2026-12-18T15:51:11.220301-03:00",
       "resumo": "Um caminhão tombou após uma colisão na BR-324, nesta sexta-feira (18), nas proximidades da entrada de São Sebastião do Passé, na Bahia.",
       "hoje": true
     },
     {
       "titulo": "BR-324 e BR-116 terão nova concessionária na Bahia",
-      "link": "https://www.google.com/url?opi=89978449&q=CAESoQEBxCJF13euNtH2QWmLY6jvNVET6B2j6rfaEKostSGh0PslyaZel0NZtnrNvoMnI0D9lFe6preuzlslmX9edM_XChFPETf12ZFDcBOJIo644HZBScGYTuYfBu2_JUgMBKMWDhcD7g4UnaOMWZWTMEI2_USGZgPJhjlNFyv1XX5hQYLtfmtWmFxkvvlDQBK_AKHP8Is3YrvmhzKQ3QWGK-tMDw&sa=U&uoh=3&ved=2ahUKEwjujPPpht6YAxUwkYkEHREJGbkQxfQBegQIDRAC&usg=AOvVaw0GRD7l5PPNVkj91XNa-qWW",
+      "link": "https://correiodopovo-al.com.br/noticia/2026/12/18/br-324-e-br-116-terao-nova-concessionaria-na-bahia",
       "fonte": "Correio do Povo Penedo",
-      "data": "2026-12-18T15:57:05.726775-03:00",
+      "data": "2026-12-18T15:51:11.220239-03:00",
       "resumo": "A Warehouse Infra Rodovias venceu o leilão que definiu a nova concessionária de trechos das rodovias BR-324 e BR-116, na Bahia.",
       "hoje": true
     },
     {
       "titulo": "BR-324 e BR-116 terão nova concessionária após leilão na Bahia",
-      "link": "https://www.google.com/url?opi=89978449&q=CAESxAEBxCJF11_9UMTxUz19g1rT7NhNBLkzr7rrUM6nfYSnKWmfjhU14f-9KMBhsN6RlqF0rHbKOF-A-_JYmmU5AqV44jkO6Ty_AynR1hcV0ZT_K3mhr6pMbpVzTmchiw85iWhUT593xOJOcQR3I4QNz0w7yxoUNdPCl2is15qUjLyugXZSAeALnbe5AfrG1GfGGjcNzP1swBGwvckdXIr8XZjULBfs1j3bKJYavrCJUWr485ZqX5Dg3u2Xl-KnmqIlKVNaW7aO&sa=U&uoh=3&ved=2ahUKEwjujPPpht6YAxUwkYkEHREJGbkQxfQBegQIChAC&usg=AOvVaw0dZ2EEATxhKBQAu8d-qML1",
+      "link": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/18/br-324-e-br-116-terao-nova-concessionaria-apos-leilao-na-bahia.ghtml",
       "fonte": "G1",
-      "data": "2026-12-18T14:57:05.726686-03:00",
+      "data": "2026-12-18T14:51:11.220085-03:00",
       "resumo": "Warehouse Infra Rodovias ficará responsável pela administração de trechos das rodovias BR-324 e BR-116. A previsão é que a empresa assuma a...",
       "hoje": true
     },
     {
-      "titulo": "Consórcio ligado ao BTG Pactual vence leilão das BR-324 e BR-116",
-      "link": "https://www.google.com/url?opi=89978449&q=CAESmgEBxCJF159gFYJZMnZYTK_GEmV5BybJWc6OoGDKCNQuvOcONWryb-z_OaRYrfhF_JwcfdBcPE4AB2tnI9ippDpNTzRY-YTrYgceepkkhR-INOE2y7_YDVC3-xLTUZSw4ex7DugaE513bo2ikU_alA9HO8T02rYAatV3yl3suV4JA4lXatTHcTuQkmVIDWsUCwYxGXycWofivpBL&sa=U&uoh=3&ved=2ahUKEwjujPPpht6YAxUwkYkEHREJGbkQxfQBegQIBRAC&usg=AOvVaw3FzoOLrTWcY9vB-XdGnSM1",
-      "fonte": "MundoBA",
-      "data": "2026-12-18T13:57:05.726815-03:00",
-      "resumo": "Warehouse Infra Rodovias S.A. assumirá trecho de 653,3 km por 30 anos com previsão de R$ 14,3 bilhões em investimentos.",
+      "titulo": "BTG PACTUAL VENCE LEILÃO DAS RODOVIAS BR-116 E BR-324",
+      "link": "https://www.google.com/url?opi=89978449&q=CAESpQEBxCJF14v_2tEmsTm-tO9sStVWkrYWaiXmrzBvr9SWbmgRhiaeEY9XsHYhctWshnEv0XdDvaHL7chsEgW8-9KyInySoLOVFtSUd8QE8Mz67-9WJkj5-MC-s5zc7Wv83tpTNovdy88mIroJwCmUJRzytzLEc63BEGklx5Ljbjw54k50Pii5fHLh-5ca31R82AVdwAg9WrxuYuWhIs5XIOtbJmQC0ls&sa=U&uoh=3&ved=2ahUKEwjbubLerd6YAxUffjABHRCYGK4QxfQBegQIBxAC&usg=AOvVaw2FsTeu-xttjRs8bOHFurAy",
+      "fonte": "Bahia Econômica",
+      "data": "2026-12-18T10:51:11.220323-03:00",
+      "resumo": "BTG Pactual vence leilão da BR-116 e BR-324, assumindo investimento de R$ 23,4 bilhões em infraestrutura. Conheça os detalhes e novidades no...",
       "hoje": true
     }
   ],
