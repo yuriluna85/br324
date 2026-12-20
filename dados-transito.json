@@ -1,6 +1,6 @@
 {
   "statusGeral": "Fluido",
-  "ultimaAtualizacao": "2026-12-19T23:56:45.153385-03:00",
+  "ultimaAtualizacao": "2026-12-20T05:57:28.667074-03:00",
   "tempoEstimadoMinutos": 75,
   "tempoNormalMinutos": 75,
   "alertas": [
@@ -22,28 +22,11 @@
   ],
   "noticias": [
     {
-      "titulo": "BTG assume 653 km de rodovias na Bahia no maior contrato rodoviário já licitado pela União",
-      "link": "https://www.google.com/url?opi=89978449&q=CAESvgEBxCJF18D4k5WuQrjob_9MLDTQ7PJ6cevk5PzLK6j6RiI8xLu_rXKSxE0wDCblBeQCQ9Cevbw3XqAFAn9T07Ha6FkUvtyRo7FRaBh9lEllOANF0m2rxnhaFoxGnB4bqP0T7SZVEJNx34OvGqBkJybprIKJfnnRSCYTKnGMoUuoqlco6nNr6ASAM7NlPkpGu2Y57ixQLl6X08I-OYiIEdO8Jq9F907uK1x59q6SNrNpSz9QQHA7jmxSf0sfUsTZ&sa=U&uoh=3&ved=2ahUKEwj58ruj_uCYAxVumSYFHQP7BdYQxfQBegQIBRAC&usg=AOvVaw0gAD9p1YWibm49Jd7edAg1",
-      "fonte": "O Cafezinho",
-      "data": "2026-12-19T09:56:49.838142-03:00",
-      "resumo": "O pedágio entre Salvador e Feira de Santana vai cair quase 20% quando a nova concessionária assumir a BR-324, com o valor total dividido em...",
-      "hoje": true
-    },
-    {
-      "titulo": "BR-116 e BR-324 na Bahia: quando o pedágio pode voltar?",
-      "link": "https://www.google.com/url?opi=89978449&q=CAESmgEBxCJF18r5cITsa_VdeJEK0iUJ5b1mM56rCot-4hxDuq0YPL1B1sMYZrf3FrfHu4Zkr7-LLGc_x-5fDzVv0WHDVZgDqTKtVhEBVy8Y4pOh699h8GZsTdLYR8dk6-Q3rrGDA0zaHWdXfex40OkmAY2oSTZco7nuWOpqS3NT68k-8vENu6UOBDVYco4Cg0WmN1WQpd8NaeUXJaiK&sa=U&uoh=3&ved=2ahUKEwj58ruj_uCYAxVumSYFHQP7BdYQxfQBegQIDRAC&usg=AOvVaw389t56LuzxC8PjZWP3pI6C",
-      "fonte": "Guru dos Carros",
-      "data": "2026-12-19T06:56:49.838107-03:00",
-      "resumo": "Leilão da Rota 2 de Julho define o melhor lance. Veja o que ainda falta para o pedágio voltar à BR-116 e à BR-324 na Bahia e como será o...",
-      "hoje": true
-    },
-    {
-      "titulo": "Bahia terá R$ 14,3 bilhões para BR-116 e BR-324; concessão foi para a BTG",
-      "link": "https://www.google.com/url?opi=89978449&q=CAESfQHEIkXXEmds7QwioOXbRHc3-I6lVF8_Mm6uu9Crhev6KrFg4SrSj8eenN24SlcQs6X8OLFrCfSgB_UBjGimer0a-Ryk6Bdy6a-C5Mp_JSoori9pQ7kQEVbkJ9If47TmkUOdXQhqKk0Sk5cdFWHMjcOzkGpyIhVbehHoD-9z&sa=U&uoh=3&ved=2ahUKEwj58ruj_uCYAxVumSYFHQP7BdYQxfQBegQIBhAC&usg=AOvVaw3Go7dBL8SKthY7nfRKn4jK",
-      "fonte": "Portal NE9",
-      "data": "2026-12-19T05:56:49.838130-03:00",
-      "resumo": "Warehouse Infra Rodovias venceu o leilão da Rota 2 de Julho com desconto de 19,45% na tarifa de pedágio. Projeto prevê duplicações...",
-      "hoje": true
+      "titulo": "Notícia de Teste: Sem ocorrências graves registradas nas últimas horas",
+      "link": "",
+      "fonte": "Mídias Locais",
+      "data": "2026-12-20T05:57:28.667074-03:00",
+      "resumo": "O tráfego na BR-324 opera sob condições normais nos principais trechos. Não há registros de acidentes severos ou interdições de faixas na rodovia."
     }
   ],
   "metricas": {
