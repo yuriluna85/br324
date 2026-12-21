@@ -1,6 +1,6 @@
 {
   "statusGeral": "Fluido",
-  "ultimaAtualizacao": "2026-12-21T05:08:31.092017-03:00",
+  "ultimaAtualizacao": "2026-12-21T15:01:22.877714-03:00",
   "tempoEstimadoMinutos": 75,
   "tempoNormalMinutos": 75,
   "alertas": [
@@ -22,11 +22,12 @@
   ],
   "noticias": [
     {
-      "titulo": "Notícia de Teste: Sem ocorrências graves registradas nas últimas horas",
-      "link": "",
-      "fonte": "Mídias Locais",
-      "data": "2026-12-21T05:08:31.092017-03:00",
-      "resumo": "O tráfego na BR-324 opera sob condições normais nos principais trechos. Não há registros de acidentes severos ou interdições de faixas na rodovia."
+      "titulo": "Carreta tomba e deixa BR-324 bloqueada por 2h",
+      "link": "https://www.portalsalvadorfm.com.br/bahia/carreta-tomba-e-deixa-br-324-bloqueada-por-2h/",
+      "fonte": "Portal Salvador FM",
+      "data": "2026-12-21T07:01:37.044207-03:00",
+      "resumo": "Tombamento aconteceu na região de Candeias, na Região Metropolitana de Salvador (RMS)",
+      "hoje": true
     }
   ],
   "metricas": {
