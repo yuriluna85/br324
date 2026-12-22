@@ -1,6 +1,6 @@
 {
   "statusGeral": "Fluido",
-  "ultimaAtualizacao": "2026-12-21T15:01:22.877714-03:00",
+  "ultimaAtualizacao": "2026-12-21T21:53:47.409248-03:00",
   "tempoEstimadoMinutos": 75,
   "tempoNormalMinutos": 75,
   "alertas": [
@@ -22,10 +22,26 @@
   ],
   "noticias": [
     {
+      "titulo": "Vídeo: Caminhão pega fogo na BR-324 e trava trânsito sentido Salvador",
+      "link": "https://www.google.com/url?opi=89978449&q=CAESqAEBxCJF19O1LHDogrbIWynciZEn_LYg8VURofgJ3YVwJCzScbwx0oQ7xyqslEIDBLAWCDcS-QxWg23jkp6myMmXupJhIm58uiiNZse9GSGR9bhnPlQ8MjfrMPyzxu3mq8c1mmb2i-XFHKSyQeAw2KbgMHcjErv_xkHNFwbcuVPIhq1tM5oY9rL9eXl5BbNP7zGYSVDGO0HwvTmWeTELQ_Wc2yTwWSjtBvs&sa=U&uoh=3&ved=2ahUKEwitsLvD5uWYAxWpnWoFHXaaEGkQxfQBegQIChAC&usg=AOvVaw3wVxEGFQv2IcUZnaoMNjr_",
+      "fonte": "Farol da Bahia",
+      "data": "2026-12-21T13:53:53.053772-03:00",
+      "resumo": "Um caminhão pegou fogo na manhã desta segunda-feira (21) na BR-324, no sentido Salvador, nas proximidades do viaduto de acesso ao município...",
+      "hoje": true
+    },
+    {
+      "titulo": "CARRETA TOMBA E BLOQUEIA PARCIALMENTE BR-324 NESTA SEGUNDA (21)",
+      "link": "https://www.google.com/url?opi=89978449&q=CAESpwEBxCJF12vcxcX6YoIlB31OwQURJwNGVSfGETkIPdewCjdCyUz1VWWjnPPX9wR6J0p5c1P1eUKwfByLJfY035Mapal3h7ActK1LFKDSqtKgmtXYTxT5ZZHQdqQLtyVvrAd99O8BliXGFtJ5D4yE54A6DWTezSIRypcWxiGrJwJDQLjmNMiSWoHnQ0dUA0lgfPqPeSZqNGtWWegz10dbJPHuCUIIlu1YrQ&sa=U&uoh=3&ved=2ahUKEwitsLvD5uWYAxWpnWoFHXaaEGkQxfQBegQICBAC&usg=AOvVaw2x_RwMUa-qaEQzlY4IusKW",
+      "fonte": "Bahia Econômica",
+      "data": "2026-12-21T08:53:53.053831-03:00",
+      "resumo": "Carreta tomba na BR-324, bloqueio parcial durou 2 horas. Ninguém ferido, causas ainda são desconhecidas. Veja detalhes do incidente.",
+      "hoje": true
+    },
+    {
       "titulo": "Carreta tomba e deixa BR-324 bloqueada por 2h",
-      "link": "https://www.portalsalvadorfm.com.br/bahia/carreta-tomba-e-deixa-br-324-bloqueada-por-2h/",
+      "link": "https://www.google.com/url?opi=89978449&q=CAESlAEBxCJF19gUABtCkU5KmBFcMTwwLq7ItW6DAOPQPqfm2tN1gddQVbbKA8AilwRVE-MD07OBRyrEUWmnMM1myDnKdx9s-u_hihRYxTUm7pZ8PnTw8wKwPTD9HURZ6XDNJQpLuIriFNCf6WyvBL_0k_TC7wqE6an0gOKqBdAtORPIvowq_yMTKV4jEqj_u6z1PtTS0yuY&sa=U&uoh=3&ved=2ahUKEwitsLvD5uWYAxWpnWoFHXaaEGkQxfQBegQIBxAC&usg=AOvVaw0TVd85K6RLJ1ECBnE9BB8X",
       "fonte": "Portal Salvador FM",
-      "data": "2026-12-21T07:01:37.044207-03:00",
+      "data": "2026-12-21T06:53:53.053794-03:00",
       "resumo": "Tombamento aconteceu na região de Candeias, na Região Metropolitana de Salvador (RMS)",
       "hoje": true
     }
