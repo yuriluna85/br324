@@ -1,7 +1,7 @@
 {
-  "statusGeral": "Atenção",
-  "ultimaAtualizacao": "2026-12-22T21:55:04.010842-03:00",
-  "tempoEstimadoMinutos": 85,
+  "statusGeral": "Fluido",
+  "ultimaAtualizacao": "2026-12-23T03:46:35.745115-03:00",
+  "tempoEstimadoMinutos": 75,
   "tempoNormalMinutos": 75,
   "alertas": [
     {
@@ -16,37 +16,28 @@
     },
     {
       "ponto": "Acesso a Feira de Santana (Km 518)",
-      "status": "Atenção",
-      "mensagem": "Aumento no fluxo habitual de veículos com retenção localizada."
+      "status": "Fluido",
+      "mensagem": "Fluxo normal."
     }
   ],
   "noticias": [
     {
-      "titulo": "Ouvintes da BandNews FM registraram um grande congestionamento na BR-324, no sentido Salvador-Feira de Santana, nas proximidades de Candeias, na tarde desta terça-feira (22). A lentidão, segundo a Polícia Rodoviária Federal, é reflexo de uma inter",
-      "link": "https://www.instagram.com/reel/DhQ8mc2DeF-/",
-      "fonte": "Instagram",
-      "data": "2026-12-22T17:55:09.455075-03:00",
-      "resumo": "há 4 horas",
-      "hoje": true
-    },
-    {
-      "titulo": "Jerônimo cobra duplicação de BRs 101, 116 e 242 e alerta sobre pedágio em nova pista da BR-324",
-      "link": "https://www.google.com/url?opi=89978449&q=CAESuQEBxCJF1wjMOFDpOQu3JyTnFmFn9ip8Fj-NVq9ECD6-rdc8wyz8bFEzH_8JJnzCFwPNpOmxEQrQNsN-ze246JtPjB-TM-mTy175YWL-BI09a8VMUaWtfL9AVU4_3zNGuWgz9Qqums19mTmjgDKpvAGxZJad9rAckjqMHB_ArmTMyB76Pg3yM4_lKhy8YOqn2NJP0m2gkeVFKO6oEXL7lzOWDN7YtTxdAppJDQyNgoFJhELUHA80NHFprA&sa=U&uoh=3&ved=2ahUKEwjn9c7WqOiYAxXjKFkFHYd6AV0QxfQBegQIBhAC&usg=AOvVaw0nJx4reY3njYr5CekOJcC9",
-      "fonte": "Política ao Ponto",
-      "data": "2026-12-22T12:55:09.455235-03:00",
-      "resumo": "Governador relata entrega de documento com cinco pontos a Lula e afirma que Bahia está entre os estados com menor extensão de rodovias...",
-      "hoje": true
+      "titulo": "Notícia de Teste: Sem ocorrências graves registradas nas últimas horas",
+      "link": "",
+      "fonte": "Mídias Locais",
+      "data": "2026-12-23T03:46:35.745115-03:00",
+      "resumo": "O tráfego na BR-324 opera sob condições normais nos principais trechos. Não há registros de acidentes severos ou interdições de faixas na rodovia."
     }
   ],
   "metricas": {
     "totalRegistros": 6,
-    "percentualFluido": 50.0,
-    "percentualAtencao": 16.7,
+    "percentualFluido": 66.7,
+    "percentualAtencao": 0.0,
     "percentualLento": 33.3,
     "totalAcidentes": 2,
     "totalObras": 0,
-    "totalCongestionamento": 1,
+    "totalCongestionamento": 0,
     "causaPrincipalLentidao": "Acidente",
-    "tempoMedioMinutos": 83.3
+    "tempoMedioMinutos": 81.7
   }
 }
