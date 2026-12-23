@@ -1,13 +1,13 @@
 {
-  "statusGeral": "Fluido",
-  "ultimaAtualizacao": "2026-12-23T03:46:35.745115-03:00",
-  "tempoEstimadoMinutos": 75,
+  "statusGeral": "Lento",
+  "ultimaAtualizacao": "2026-12-23T11:31:58.595110-03:00",
+  "tempoEstimadoMinutos": 95,
   "tempoNormalMinutos": 75,
   "alertas": [
     {
       "ponto": "Pedágio de Simões Filho (Km 599)",
-      "status": "Fluido",
-      "mensagem": "Fluxo normal."
+      "status": "Lento",
+      "mensagem": "Lentidão acentuada devido a registro de acidente nas imediações."
     },
     {
       "ponto": "Trecho de Amélia Rodrigues (Km 545)",
@@ -22,22 +22,31 @@
   ],
   "noticias": [
     {
-      "titulo": "Notícia de Teste: Sem ocorrências graves registradas nas últimas horas",
-      "link": "",
-      "fonte": "Mídias Locais",
-      "data": "2026-12-23T03:46:35.745115-03:00",
-      "resumo": "O tráfego na BR-324 opera sob condições normais nos principais trechos. Não há registros de acidentes severos ou interdições de faixas na rodovia."
+      "titulo": "Um trecho da BR-324, na altura de Simões Filho, na Região Metropolitana de Salvador, foi liberado após o tombamento de um caminhão. O acidente aconteceu na manhã desta quarta-feira (23), por volta das 5h20 da manhã, no quilômetro 596 da rodovia. A",
+      "link": "https://www.google.com/url?opi=89978449&q=CAESZwHEIkXXyzfmCjptnV75sxPT16TZQ9jPzLBck81QGmzs6ANHheuOrxGAGIl6J8uhiuUVtuQoifUl-bb1li7jqUQIgGhcHARDgv-EU7PDO8KgssPKfFAVIWWtYDF_Fbq6rGyvb0xEDv8&sa=U&uoh=3&ved=2ahUKEwjzlvKh3-mYAxUcCYYAHfslEicQxfQBegQIBxAC&usg=AOvVaw1JzQ8Chh92oZHen-KCodL2",
+      "fonte": "Instagram",
+      "data": "2026-12-23T09:32:02.637866-03:00",
+      "resumo": "há 2 horas",
+      "hoje": true
+    },
+    {
+      "titulo": "BR-324 tem pista liberada após acidente em Simões Filho",
+      "link": "https://bahia.ba/bahia/br-324-tem-pista-liberada-apos-acidente-em-simoes-filho/",
+      "fonte": "bahia.ba",
+      "data": "2026-12-23T08:32:02.638011-03:00",
+      "resumo": "Um trecho da BR-324, em Simões Filho, na Região Metropolitana de Salvador (RMS), foi liberado ao tráfego às 8h19 desta quarta-feira (23),...",
+      "hoje": true
     }
   ],
   "metricas": {
     "totalRegistros": 6,
-    "percentualFluido": 66.7,
+    "percentualFluido": 50.0,
     "percentualAtencao": 0.0,
-    "percentualLento": 33.3,
-    "totalAcidentes": 2,
+    "percentualLento": 50.0,
+    "totalAcidentes": 3,
     "totalObras": 0,
     "totalCongestionamento": 0,
     "causaPrincipalLentidao": "Acidente",
-    "tempoMedioMinutos": 81.7
+    "tempoMedioMinutos": 85.0
   }
 }
