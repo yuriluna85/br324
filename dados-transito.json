@@ -1,13 +1,13 @@
 {
-  "statusGeral": "Lento",
-  "ultimaAtualizacao": "2026-12-23T21:34:31.883172-03:00",
-  "tempoEstimadoMinutos": 95,
+  "statusGeral": "Fluido",
+  "ultimaAtualizacao": "2026-12-24T03:55:25.431889-03:00",
+  "tempoEstimadoMinutos": 75,
   "tempoNormalMinutos": 75,
   "alertas": [
     {
       "ponto": "Pedágio de Simões Filho (Km 599)",
-      "status": "Lento",
-      "mensagem": "Lentidão acentuada devido a registro de acidente nas imediações."
+      "status": "Fluido",
+      "mensagem": "Fluxo normal."
     },
     {
       "ponto": "Trecho de Amélia Rodrigues (Km 545)",
@@ -22,39 +22,22 @@
   ],
   "noticias": [
     {
-      "titulo": "TRECHO DA BR-324 É LIBERADO APÓS CAMINHÃO TOMBAR EM SIMÕES FILHO",
-      "link": "https://www.google.com/url?opi=89978449&q=CAESqgEBxCJF13dh_EXeN7cyWB4mleBD2nECOIqVY97seRjo9w3xzR9tJfwziIDNBK6OFstu6cD_R9TL_MOTzMLfRQ-U9_f_o2toO_Qk62HS-AMQVvi3m0B2o7m0p29eTeDFfHYpCWaAVjgCOOl2q1uywuZfXlp7_WtYQYo5P59XA4km1SFx4jrelk4vHQUmMfokHLL524igGLXjmSeCcRV17xMj-UkKg7tEqi3ksw&sa=U&uoh=3&ved=2ahUKEwiM38n55eqYAxXCp7AFHS3YH7oQxfQBegQIChAC&usg=AOvVaw2Gg6RJ-kp-ZksN8rl2E2Mi",
-      "fonte": "Bahia Econômica",
-      "data": "2026-12-23T12:34:36.787505-03:00",
-      "resumo": "Um trecho da BR-324, em Simões Filho, na Região Metropolitana de Salvador, foi liberado por volta das 8h desta quarta-feira (23),...",
-      "hoje": true
-    },
-    {
-      "titulo": "Um trecho da BR-324, na altura de Simões Filho, na Região Metropolitana de Salvador, foi liberado após o tombamento de um caminhão. O acidente aconteceu na manhã desta quarta-feira (23), por volta das 5h20 da manhã, no quilômetro 596 da rodovia. A",
-      "link": "https://www.instagram.com/reel/DhSofXJlfeg/",
-      "fonte": "Instagram",
-      "data": "2026-12-23T09:34:36.787367-03:00",
-      "resumo": "há 12 horas",
-      "hoje": true
-    },
-    {
-      "titulo": "BR-324 tem pista liberada após acidente em Simões Filho",
-      "link": "https://www.google.com/url?opi=89978449&q=CAESiwEBxCJF16VtZh8oPKSeMIK5FOlsa4QAbMH8RR4lMHMZcYKzbeqTvEJQUBE0FxkAGEtuCFCSmG6tWn9-whK6yD7EsXQIki5jtCmY8A_cVJBmNDnx9_e737Jaj9DLkQkuY0TXafw38hPdAMjmXX_ZXMk5Gd7bpieyUp17V8OfT_Sr2x1MEdH84S1kkIy8&sa=U&uoh=3&ved=2ahUKEwiM38n55eqYAxXCp7AFHS3YH7oQxfQBegQIDRAC&usg=AOvVaw3gPphvxZWuFXcu_49eFm16",
-      "fonte": "bahia.ba",
-      "data": "2026-12-23T08:34:36.787516-03:00",
-      "resumo": "Um trecho da BR-324, em Simões Filho, na Região Metropolitana de Salvador (RMS), foi liberado ao tráfego às 8h19 desta quarta-feira (23),...",
-      "hoje": true
+      "titulo": "Notícia de Teste: Sem ocorrências graves registradas nas últimas horas",
+      "link": "",
+      "fonte": "Mídias Locais",
+      "data": "2026-12-24T03:55:25.431889-03:00",
+      "resumo": "O tráfego na BR-324 opera sob condições normais nos principais trechos. Não há registros de acidentes severos ou interdições de faixas na rodovia."
     }
   ],
   "metricas": {
     "totalRegistros": 6,
-    "percentualFluido": 50.0,
+    "percentualFluido": 66.7,
     "percentualAtencao": 0.0,
-    "percentualLento": 50.0,
-    "totalAcidentes": 3,
+    "percentualLento": 33.3,
+    "totalAcidentes": 2,
     "totalObras": 0,
     "totalCongestionamento": 0,
     "causaPrincipalLentidao": "Acidente",
-    "tempoMedioMinutos": 85.0
+    "tempoMedioMinutos": 81.7
   }
 }
