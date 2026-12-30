@@ -1,6 +1,6 @@
 {
   "statusGeral": "Fluido",
-  "ultimaAtualizacao": "2026-12-30T12:28:45.616491-03:00",
+  "ultimaAtualizacao": "2026-12-30T18:34:19.550449-03:00",
   "tempoEstimadoMinutos": 75,
   "tempoNormalMinutos": 75,
   "alertas": [
@@ -25,7 +25,7 @@
       "titulo": "Ferry-boat tem fila de seis horas em Salvador; veja alternativa para chegar à Ilha de Itaparica",
       "link": "https://www.metro1.com.br/noticias/cidade/193596,ferry-boat-tem-fila-de-seis-horas-em-salvador-veja-alternativa-para-chegar-a-ilha-de-itaparica",
       "fonte": "Rádio Metrópole",
-      "data": "2026-12-30T09:28:52.608477-03:00",
+      "data": "2026-12-30T09:34:23.621087-03:00",
       "resumo": "Viagem por rodovias passa pela BR-324, BR-101 e BA-001 e pode durar até 4h15, sem considerar paradas e congestionamentos.",
       "hoje": true
     }
