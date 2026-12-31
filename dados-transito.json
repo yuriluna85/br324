@@ -1,6 +1,6 @@
 {
   "statusGeral": "Fluido",
-  "ultimaAtualizacao": "2026-12-30T23:03:07.040906-03:00",
+  "ultimaAtualizacao": "2026-12-31T06:40:16.447272-03:00",
   "tempoEstimadoMinutos": 75,
   "tempoNormalMinutos": 75,
   "alertas": [
@@ -22,11 +22,11 @@
   ],
   "noticias": [
     {
-      "titulo": "Ferry-boat tem fila de seis horas em Salvador; veja alternativa para chegar à Ilha de Itaparica",
-      "link": "https://www.metro1.com.br/noticias/cidade/193596,ferry-boat-tem-fila-de-seis-horas-em-salvador-veja-alternativa-para-chegar-a-ilha-de-itaparica",
-      "fonte": "Rádio Metrópole",
-      "data": "2026-12-30T10:03:11.166782-03:00",
-      "resumo": "Viagem por rodovias passa pela BR-324, BR-101 e BA-001 e pode durar até 4h15, sem considerar paradas e congestionamentos.",
+      "titulo": "PRF registra duas mortes na BR 324 nas últimas horas",
+      "link": "https://www.jornalfolhadoestado.com/policia/prf-registra-duas-mortes-na-br-324-nas-ultimas-horas/",
+      "fonte": "Folha do Estado da Bahia",
+      "data": "2026-12-31T06:17:19.852121-03:00",
+      "resumo": "Duas mortes foram registradas na BR 324, entre Feira de Santana e Salvador nas últimas horas, sendo uma por acidente entre veículos,...",
       "hoje": true
     }
   ],
