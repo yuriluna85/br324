@@ -1,6 +1,6 @@
 {
   "statusGeral": "Fluido",
-  "ultimaAtualizacao": "2026-12-31T06:40:16.447272-03:00",
+  "ultimaAtualizacao": "2026-12-31T14:37:47.768452-03:00",
   "tempoEstimadoMinutos": 75,
   "tempoNormalMinutos": 75,
   "alertas": [
@@ -25,7 +25,7 @@
       "titulo": "PRF registra duas mortes na BR 324 nas últimas horas",
       "link": "https://www.jornalfolhadoestado.com/policia/prf-registra-duas-mortes-na-br-324-nas-ultimas-horas/",
       "fonte": "Folha do Estado da Bahia",
-      "data": "2026-12-31T06:17:19.852121-03:00",
+      "data": "2026-12-31T06:37:51.782059-03:00",
       "resumo": "Duas mortes foram registradas na BR 324, entre Feira de Santana e Salvador nas últimas horas, sendo uma por acidente entre veículos,...",
       "hoje": true
     }
